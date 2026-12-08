@@ -1,0 +1,5 @@
+# Created at 2026-11-04T21:31:52.702
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Purnima_Work\GrowSkillIT\Eclipse_Workspace\api_rest_assured_automation_project\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

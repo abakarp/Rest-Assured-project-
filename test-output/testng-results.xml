@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-12T15:42:22 IST" name="Suite" finished-at="2026-11-12T15:42:26 IST" duration-ms="3699">
+    <groups>
+    </groups>
+    <test started-at="2026-11-12T15:42:22 IST" name="Test" finished-at="2026-11-12T15:42:26 IST" duration-ms="3699">
+      <class name="testcases.C_AddProductTest">
+        <test-method signature="addInvalidProductToCart()[pri:0, instance:testcases.C_AddProductTest@72a85671]" started-at="2026-11-12T15:42:25 IST" name="addInvalidProductToCart" finished-at="2026-11-12T15:42:25 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addInvalidProductToCart -->
+        <test-method signature="addValidProductToCart()[pri:0, instance:testcases.C_AddProductTest@72a85671]" started-at="2026-11-12T15:42:25 IST" name="addValidProductToCart" finished-at="2026-11-12T15:42:26 IST" duration-ms="614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addValidProductToCart -->
+      </class> <!-- testcases.C_AddProductTest -->
+      <class name="testcases.B_ProductDetailsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.B_ProductDetailsTest@5be067de]" started-at="2026-11-12T15:42:22 IST" name="setup" finished-at="2026-11-12T15:42:25 IST" duration-ms="2078" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validateGetProductList()[pri:0, instance:testcases.B_ProductDetailsTest@5be067de]" started-at="2026-11-12T15:42:25 IST" name="validateGetProductList" finished-at="2026-11-12T15:42:25 IST" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateGetProductList -->
+      </class> <!-- testcases.B_ProductDetailsTest -->
+      <class name="testcases.D_DeleteProductTest">
+        <test-method signature="validateDeleteProduct()[pri:0, instance:testcases.D_DeleteProductTest@6722db6e]" started-at="2026-11-12T15:42:26 IST" name="validateDeleteProduct" finished-at="2026-11-12T15:42:26 IST" duration-ms="137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateDeleteProduct -->
+        <test-method signature="validateReDeleteProduct()[pri:0, instance:testcases.D_DeleteProductTest@6722db6e]" started-at="2026-11-12T15:42:26 IST" name="validateReDeleteProduct" finished-at="2026-11-12T15:42:26 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateReDeleteProduct -->
+      </class> <!-- testcases.D_DeleteProductTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
